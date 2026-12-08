@@ -1,0 +1,401 @@
+/* =================================
+   WEBSITE COLOR PALETTE
+================================= */
+
+:root {
+    --background: #101820;
+    --panel: #1b2732;
+    --accent: #83b8d2;
+    --heading: #f1f5f9;
+    --text: #aebdc8;
+    --border: #30404c;
+}
+
+
+/* =================================
+   GLOBAL SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--background);
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    padding: 22px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--heading);
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 15px;
+    transition: color 0.25s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+
+/* =================================
+   HOMEPAGE BANNER
+================================= */
+
+.hero {
+    min-height: 70vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 80px 25px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #24404b 0%,
+            #101820 75%
+        );
+
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    color: var(--heading);
+    line-height: 1.2;
+    margin: 20px 0;
+    letter-spacing: -2px;
+}
+
+.hero h2 {
+    color: var(--accent);
+    font-size: clamp(19px, 3vw, 28px);
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.button {
+    display: inline-block;
+
+    border: 1px solid var(--accent);
+    color: var(--accent);
+
+    padding: 12px 28px;
+    margin-top: 30px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition:
+        background 0.25s,
+        color 0.25s;
+}
+
+.button:hover {
+    background: var(--accent);
+    color: var(--background);
+}
+
+
+/* =================================
+   CONTENT SECTIONS
+================================= */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 35px;
+}
+
+.section h2 {
+    color: var(--heading);
+    font-size: 36px;
+    margin: 10px 0 25px;
+}
+
+.intro {
+    max-width: 850px;
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.section-description {
+    max-width: 800px;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+
+/* =================================
+   PROJECT GALLERY
+================================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+
+    transition:
+        transform 0.25s,
+        border-color 0.25s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+
+/* =================================
+   PROJECT IMAGES
+================================= */
+
+.project-image {
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #203c49,
+            #15232d
+        );
+
+    color: #547585;
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 5px;
+
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =================================
+   PROJECT DESCRIPTIONS
+================================= */
+
+.project-content {
+    padding: 24px;
+}
+
+.category {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-content h3 {
+    color: var(--heading);
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.project-content p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    border-top: 1px solid var(--border);
+    padding: 45px 20px;
+    font-size: 14px;
+}
+
+.footer-name {
+    color: var(--heading);
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    color: var(--text);
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+
+/* =================================
+   TABLET COMPATIBILITY
+================================= */
+
+@media (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 65px 30px;
+    }
+}
+
+
+/* =================================
+   MOBILE COMPATIBILITY
+================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 22px;
+    }
+
+    .hero {
+        min-height: 60vh;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+}
+
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+    .project-card:hover {
+        transform: none;
+    }
+}
