@@ -399,3 +399,30 @@ footer {
         transform: none;
     }
 }
+/* Columbia Glacier Background */
+
+.hero {
+    background:
+        linear-gradient(
+            rgba(10, 18, 26, 0.45),
+            rgba(10, 18, 26, 0.70)
+        ),
+        url("Columbia.jpeg");
+
+    background-size: cover;
+    background-position: center 60%;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+}
+
+.hero h1 {
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero h2 {
+    color: #d1e7f2;
+}
+
+.hero p {
+    color: #e2e8f0;
+}
