@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kakhovka Reservoir Analysis | Will Watters</title>
+
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                WILL WATTERS
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <a href="index.html#portfolio" class="back-link">
+            &larr; Back to Portfolio
+        </a>
+
+        <!-- Project Title -->
+
+        <div class="project-header">
+
+            <h1>
+                Land Cover Change Following the
+                Kakhovka Dam Collapse
+            </h1>
+
+            <p class="project-subtitle">
+                Ukraine | Multitemporal Remote Sensing Analysis
+                | 2021–2026
+            </p>
+
+        </div>
+
+        <!-- Banner -->
+
+        <img
+            src="2026subset.jpg"
+            class="project-banner"
+            alt="2026 satellite imagery of the Kakhovka Reservoir">
+
+        <!-- Project Information -->
+
+        <div class="project-details">
+
+            <div>
+                <h3>Affiliation</h3>
+                <p>Tarleton State University</p>
+            </div>
+
+            <div>
+                <h3>Course</h3>
+                <p>Applied Remote Sensing</p>
+            </div>
+
+            <div>
+                <h3>Software</h3>
+                <p>ERDAS Imagine</p>
+            </div>
+
+            <div>
+                <h3>Data Source</h3>
+                <p>Sentinel-2 L2A</p>
+            </div>
+
+        </div>
+
+        <!-- Project Description -->
+
+        <section class="project-section">
+
+            <h2>Project Description</h2>
+
+            <p>
+                This project investigates land cover changes
+                surrounding the Kakhovka Reservoir in Ukraine
+                before and after the June 2023 dam collapse.
+                Satellite imagery from 2021, 2023, and 2026
+                was analyzed to examine immediate and
+                longer-term environmental changes.
+            </p>
+
+        </section>
+
+        <!-- Satellite Imagery -->
+
+        <section class="project-section">
+
+            <h2>Satellite Imagery</h2>
+
+            <div class="imagery-comparison">
+
+                <div class="satellite-panel">
+                    <img
+                        src="2021_Subset.jpg"
+                        alt="2021 pre-collapse satellite imagery"
+                        loading="lazy">
+                    <span class="year-label">2021</span>
+                </div>
+
+                <div class="satellite-panel">
+                    <img
+                        src="Ukraine_2023_subset.jpg"
+                        alt="2023 post-collapse satellite imagery"
+                        loading="lazy">
+                    <span class="year-label">2023</span>
+                </div>
+
+                <div class="satellite-panel">
+                    <img
+                        src="2026subset.jpg"
+                        alt="2026 satellite imagery"
+                        loading="lazy">
+                    <span class="year-label">2026</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Methodology -->
+
+        <section class="project-section">
+
+            <h2>Methodology</h2>
+
+            <p>
+                Sentinel-2 Level-2A imagery was processed
+                in ERDAS Imagine. Training samples were
+                developed for five land cover classes,
+                followed by supervised maximum likelihood
+                classification.
+            </p>
+
+            <p>
+                Classification accuracy was evaluated
+                using stratified random sampling.
+                The resulting thematic classifications
+                were compared to examine changes
+                in land cover over time.
+            </p>
+
+        </section>
+
+        <!-- Thematic Classification Maps -->
+
+        <section class="project-section">
+
+            <h2>Land Cover Classification</h2>
+
+            <div class="map-gallery">
+
+                <figure class="map-item">
+                    <a href="21class.jpg" target="_blank"
+                       rel="noopener">
+                        <img src="21class.jpg"
+                             alt="2021 land cover classification"
+                             loading="lazy">
+                    </a>
+                    <figcaption>
+                        2021 Land Cover Classification
+                    </figcaption>
+                </figure>
+
+                <figure class="map-item">
+                    <a href="23class.jpg" target="_blank"
+                       rel="noopener">
+                        <img src="23class.jpg"
+                             alt="2023 land cover classification"
+                             loading="lazy">
+                    </a>
+                    <figcaption>
+                        2023 Land Cover Classification
+                    </figcaption>
+                </figure>
+
+                <figure class="map-item">
+                    <a href="26class.jpg" target="_blank"
+                       rel="noopener">
+                        <img src="26class.jpg"
+                             alt="2026 land cover classification"
+                             loading="lazy">
+                    </a>
+                    <figcaption>
+                        2026 Land Cover Classification
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Change Detection -->
+
+        <section class="project-section">
+
+            <h2>Change Detection</h2>
+
+            <div class="map-gallery two-column">
+
+                <figure class="map-item">
+                    <a href="Layout1.jpg" target="_blank"
+                       rel="noopener">
+                        <img src="Layout1.jpg"
+                             alt="Change detection map one"
+                             loading="lazy">
+                    </a>
+                    <figcaption>Change Detection Map 1</figcaption>
+                </figure>
+
+                <figure class="map-item">
+                    <a href="Layout2.jpg" target="_blank"
+                       rel="noopener">
+                        <img src="Layout2.jpg"
+                             alt="Change detection map two"
+                             loading="lazy">
+                    </a>
+                    <figcaption>Change Detection Map 2</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Research Findings -->
+
+        <section class="project-section">
+
+            <h2>Key Findings</h2>
+
+            <p>
+                The multitemporal imagery documents visible
+                changes in surface water extent and vegetation
+                within the study area following the dam collapse.
+                The thematic classifications provide additional
+                information about the distribution and
+                transformation of land cover.
+            </p>
+
+            <!-- Add verified quantitative findings here. -->
+
+        </section>
+
+        <!-- Accuracy Assessment -->
+
+        <section class="project-section">
+
+            <h2>Classification Accuracy</h2>
+
+            <div class="accuracy-grid">
+
+                <div class="accuracy-card">
+                    <span class="accuracy-year">2021</span>
+                    <span class="accuracy-value">≈87%</span>
+                    <span class="accuracy-caption">
+                        Overall Accuracy
+                    </span>
+                </div>
+
+                <div class="accuracy-card">
+                    <span class="accuracy-year">2023</span>
+                    <span class="accuracy-value">≈84%</span>
+                    <span class="accuracy-caption">
+                        Overall Accuracy
+                    </span>
+                </div>
+
+                <div class="accuracy-card">
+                    <span class="accuracy-year">2026</span>
+                    <span class="accuracy-value">≈84%</span>
+                    <span class="accuracy-caption">
+                        Overall Accuracy
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Research Limitations -->
+
+        <section class="project-section">
+
+            <h2>Research Limitations</h2>
+
+            <p>
+                Potential limitations include the spatial
+                resolution of Sentinel-2 imagery, seasonal
+                differences in vegetation, and spectral
+                similarities between land cover classes.
+                Classification uncertainty should be
+                considered when interpreting the results.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p class="footer-name">Will Watters</p>
+
+        <p>Geospatial Analysis &amp; Cartography</p>
+
+        <p class="copyright">
+            &copy; 2026 Will Watters
+        </p>
+
+    </footer>
+
+</body>
+</html>
